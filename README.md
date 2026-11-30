@@ -121,7 +121,7 @@ Run the notebooks in order. The decoder notebooks need the future-prediction che
 
 ## Authors
 
-Ananya Gawade (B23309), Rajsi Sangra (B23285)
+Ananya Gawade 
 
 ## Acknowledgements
 
